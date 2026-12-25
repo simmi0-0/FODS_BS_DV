@@ -1,0 +1,13 @@
+city,year,forecast_incidents,lower_95,upper_95,model,world_cup_year
+Austin,2027,6488,5127,7950,last_observation,False
+Austin,2028,6488,4674,8257,last_observation,False
+Austin,2029,6488,4452,8573,last_observation,False
+Austin,2030,6488,4219,8780,last_observation,True
+Austin,2031,6488,3978,9084,last_observation,False
+Austin,2032,6488,3860,9304,last_observation,False
+Chicago,2027,45375,39103,51931,last_observation,False
+Chicago,2028,45375,37245,53454,last_observation,False
+Chicago,2029,45375,35840,54659,last_observation,False
+Chicago,2030,45375,34711,56189,last_observation,True
+Chicago,2031,45375,33451,57099,last_observation,False
+Chicago,2032,45375,32556,57838,last_observation,False

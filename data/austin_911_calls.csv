@@ -1,0 +1,17 @@
+year,initial_problem_category,calls,complete
+2023,Aggravated Assault,8,true
+2023,Child Abuse/Neglect,8,true
+2023,Disturbance,46932,true
+2023,Simple Assault,44,true
+2024,Aggravated Assault,12,true
+2024,Child Abuse/Neglect,4,true
+2024,Disturbance,45299,true
+2024,Simple Assault,50,true
+2025,Aggravated Assault,16,true
+2025,Child Abuse/Neglect,2,true
+2025,Disturbance,45252,true
+2025,Simple Assault,52,true
+2026,Aggravated Assault,12,false
+2026,Child Abuse/Neglect,6,false
+2026,Disturbance,41471,false
+2026,Simple Assault,50,false
